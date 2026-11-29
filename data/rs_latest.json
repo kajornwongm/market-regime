@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T22:04:55.571503Z",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-29T22:05:09.408163Z",
+  "date": "2026-11-29",
   "signal": {
     "mode": "ACTIVE",
     "l1_top": [
@@ -22,8 +22,8 @@
     "sells": [],
     "buys": [],
     "holds": [
-      "EWT",
-      "EWY"
+      "EWY",
+      "EWT"
     ],
     "l2_active": false,
     "l2_sectors": [],
@@ -167,18 +167,6 @@
         "outperforms": true
       },
       {
-        "ticker": "XLU",
-        "name": "Utilities",
-        "rs": 0.8914,
-        "outperforms": false
-      },
-      {
-        "ticker": "XLRE",
-        "name": "Real Estate",
-        "rs": NaN,
-        "outperforms": false
-      },
-      {
         "ticker": "XLB",
         "name": "Materials",
         "rs": 1.0813,
@@ -197,9 +185,21 @@
         "outperforms": false
       },
       {
+        "ticker": "XLRE",
+        "name": "Real Estate",
+        "rs": 0.9869,
+        "outperforms": false
+      },
+      {
         "ticker": "XLY",
         "name": "Cons. Discretionary",
         "rs": 0.9669,
+        "outperforms": false
+      },
+      {
+        "ticker": "XLU",
+        "name": "Utilities",
+        "rs": 0.8914,
         "outperforms": false
       },
       {
@@ -535,12 +535,12 @@
           "ticker": "XLRE",
           "name": "Real Estate",
           "values": [
-            1.0,
-            1.0,
-            1.0,
-            1.0,
-            1.0,
-            1.0
+            0.91,
+            0.91,
+            0.95,
+            0.96,
+            0.99,
+            0.99
           ]
         },
         {
@@ -596,10 +596,10 @@
     "clarity_score": 10.0,
     "clarity_components": {
       "margin": 10.0,
-      "consistency": 9.99,
+      "consistency": 10.0,
       "volume": 10.0,
       "avg_rs": 1.5021,
-      "streak": 3,
+      "streak": 4,
       "threshold": 5.5
     }
   },
@@ -741,10 +741,6 @@
     ],
     [
       "EWY",
-      "SMH"
-    ],
-    [
-      "EWY",
       "EWT"
     ],
     [
@@ -774,16 +770,20 @@
     [
       "EWT",
       "EWY"
+    ],
+    [
+      "EWT",
+      "EWY"
     ]
   ],
   "prev_holdings": [
     {
-      "ticker": "EWY",
+      "ticker": "EWT",
       "weight": 0.5,
       "layer": "L1"
     },
     {
-      "ticker": "EWT",
+      "ticker": "EWY",
       "weight": 0.5,
       "layer": "L1"
     }

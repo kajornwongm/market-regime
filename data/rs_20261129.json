@@ -1,0 +1,799 @@
+{
+  "generated_at": "2026-11-29T22:05:09.408163Z",
+  "date": "2026-11-29",
+  "signal": {
+    "mode": "ACTIVE",
+    "l1_top": [
+      "EWT",
+      "EWY"
+    ],
+    "final_holdings": [
+      {
+        "ticker": "EWT",
+        "weight": 0.5,
+        "layer": "L1"
+      },
+      {
+        "ticker": "EWY",
+        "weight": 0.5,
+        "layer": "L1"
+      }
+    ],
+    "sells": [],
+    "buys": [],
+    "holds": [
+      "EWY",
+      "EWT"
+    ],
+    "l2_active": false,
+    "l2_sectors": [],
+    "l1_ranking": [
+      {
+        "ticker": "EWT",
+        "name": "\ud83c\uddf9\ud83c\uddfc Taiwan",
+        "rs": 1.5348,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "EWY",
+        "name": "\ud83c\uddf0\ud83c\uddf7 Korea",
+        "rs": 1.4695,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "SMH",
+        "name": "\ud83c\uddfa\ud83c\uddf8 US Semiconductors",
+        "rs": 1.3572,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "QQQ",
+        "name": "\ud83c\uddfa\ud83c\uddf8 US Tech (Nasdaq-100)",
+        "rs": 1.0914,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "VOO",
+        "name": "\ud83c\uddfa\ud83c\uddf8 US Large Cap",
+        "rs": 1.0524,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "EWW",
+        "name": "\ud83c\uddf2\ud83c\uddfd Mexico",
+        "rs": 1.0287,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "EWG",
+        "name": "\ud83c\udde9\ud83c\uddea Germany",
+        "rs": 1.0107,
+        "asset_class": "equity",
+        "outperforms": true
+      },
+      {
+        "ticker": "KSA",
+        "name": "\ud83c\uddf8\ud83c\udde6 Saudi Arabia",
+        "rs": 0.9332,
+        "asset_class": "equity",
+        "outperforms": false
+      },
+      {
+        "ticker": "IEF",
+        "name": "\ud83d\udfe1 US 7-10yr Bond",
+        "rs": 0.9115,
+        "asset_class": "bond",
+        "outperforms": false
+      },
+      {
+        "ticker": "EWZ",
+        "name": "\ud83c\udde7\ud83c\uddf7 Brazil",
+        "rs": 0.8957,
+        "asset_class": "equity",
+        "outperforms": false
+      },
+      {
+        "ticker": "EWQ",
+        "name": "\ud83c\uddeb\ud83c\uddf7 France",
+        "rs": 0.8914,
+        "asset_class": "equity",
+        "outperforms": false
+      },
+      {
+        "ticker": "INDA",
+        "name": "\ud83c\uddee\ud83c\uddf3 India",
+        "rs": 0.8861,
+        "asset_class": "equity",
+        "outperforms": false
+      },
+      {
+        "ticker": "GLD",
+        "name": "\ud83e\udd47 Gold",
+        "rs": 0.8838,
+        "asset_class": "gold",
+        "outperforms": false
+      },
+      {
+        "ticker": "MCHI",
+        "name": "\ud83c\udde8\ud83c\uddf3 China",
+        "rs": 0.8784,
+        "asset_class": "equity",
+        "outperforms": false
+      },
+      {
+        "ticker": "VNM",
+        "name": "\ud83c\uddfb\ud83c\uddf3 Vietnam",
+        "rs": 0.877,
+        "asset_class": "equity",
+        "outperforms": false
+      },
+      {
+        "ticker": "TLT",
+        "name": "\ud83d\udfe1 US 20yr Bond",
+        "rs": 0.8715,
+        "asset_class": "bond",
+        "outperforms": false
+      }
+    ],
+    "l2_ranking": [
+      {
+        "ticker": "SMH",
+        "name": "Semiconductors",
+        "rs": 1.3601,
+        "outperforms": true
+      },
+      {
+        "ticker": "XLE",
+        "name": "Energy",
+        "rs": 1.3584,
+        "outperforms": true
+      },
+      {
+        "ticker": "XLV",
+        "name": "Health Care",
+        "rs": 1.1255,
+        "outperforms": true
+      },
+      {
+        "ticker": "XLP",
+        "name": "Cons. Staples",
+        "rs": 1.1217,
+        "outperforms": true
+      },
+      {
+        "ticker": "XLB",
+        "name": "Materials",
+        "rs": 1.0813,
+        "outperforms": true
+      },
+      {
+        "ticker": "XLI",
+        "name": "Industrials",
+        "rs": 1.0241,
+        "outperforms": true
+      },
+      {
+        "ticker": "XLF",
+        "name": "Financials",
+        "rs": 0.9992,
+        "outperforms": false
+      },
+      {
+        "ticker": "XLRE",
+        "name": "Real Estate",
+        "rs": 0.9869,
+        "outperforms": false
+      },
+      {
+        "ticker": "XLY",
+        "name": "Cons. Discretionary",
+        "rs": 0.9669,
+        "outperforms": false
+      },
+      {
+        "ticker": "XLU",
+        "name": "Utilities",
+        "rs": 0.8914,
+        "outperforms": false
+      },
+      {
+        "ticker": "GLD",
+        "name": "\ud83e\udd47 Gold",
+        "rs": 0.8856,
+        "outperforms": false
+      },
+      {
+        "ticker": "TLT",
+        "name": "\ud83d\udfe1 US 20yr Bond",
+        "rs": 0.8734,
+        "outperforms": false
+      },
+      {
+        "ticker": "XLC",
+        "name": "Communication",
+        "rs": 0.8646,
+        "outperforms": false
+      }
+    ],
+    "l1_heatmap": {
+      "months": [
+        "Jun 26",
+        "Jul 26",
+        "Aug 26",
+        "Sep 26",
+        "Oct 26",
+        "Nov 26"
+      ],
+      "rows": [
+        {
+          "ticker": "VOO",
+          "name": "\ud83c\uddfa\ud83c\uddf8 US Large Cap",
+          "values": [
+            1.08,
+            0.92,
+            0.95,
+            1.06,
+            0.95,
+            1.05
+          ]
+        },
+        {
+          "ticker": "QQQ",
+          "name": "\ud83c\uddfa\ud83c\uddf8 US Tech (Nasdaq-100)",
+          "values": [
+            1.09,
+            1.04,
+            0.97,
+            1.0,
+            1.05,
+            1.09
+          ]
+        },
+        {
+          "ticker": "SMH",
+          "name": "\ud83c\uddfa\ud83c\uddf8 US Semiconductors",
+          "values": [
+            1.62,
+            1.7,
+            1.39,
+            1.3,
+            1.43,
+            1.36
+          ]
+        },
+        {
+          "ticker": "EWY",
+          "name": "\ud83c\uddf0\ud83c\uddf7 Korea",
+          "values": [
+            2.11,
+            2.09,
+            1.64,
+            1.7,
+            1.56,
+            1.47
+          ]
+        },
+        {
+          "ticker": "INDA",
+          "name": "\ud83c\uddee\ud83c\uddf3 India",
+          "values": [
+            0.75,
+            0.81,
+            0.79,
+            0.84,
+            0.85,
+            0.89
+          ]
+        },
+        {
+          "ticker": "EWG",
+          "name": "\ud83c\udde9\ud83c\uddea Germany",
+          "values": [
+            0.79,
+            0.86,
+            0.85,
+            0.94,
+            0.93,
+            1.01
+          ]
+        },
+        {
+          "ticker": "EWZ",
+          "name": "\ud83c\udde7\ud83c\uddf7 Brazil",
+          "values": [
+            0.99,
+            1.04,
+            1.1,
+            1.06,
+            1.25,
+            0.9
+          ]
+        },
+        {
+          "ticker": "EWT",
+          "name": "\ud83c\uddf9\ud83c\uddfc Taiwan",
+          "values": [
+            1.41,
+            1.48,
+            1.29,
+            1.36,
+            1.46,
+            1.53
+          ]
+        },
+        {
+          "ticker": "VNM",
+          "name": "\ud83c\uddfb\ud83c\uddf3 Vietnam",
+          "values": [
+            1.08,
+            0.97,
+            0.8,
+            0.89,
+            0.83,
+            0.88
+          ]
+        },
+        {
+          "ticker": "MCHI",
+          "name": "\ud83c\udde8\ud83c\uddf3 China",
+          "values": [
+            0.87,
+            0.76,
+            0.77,
+            0.72,
+            0.79,
+            0.88
+          ]
+        },
+        {
+          "ticker": "EWQ",
+          "name": "\ud83c\uddeb\ud83c\uddf7 France",
+          "values": [
+            0.87,
+            0.89,
+            0.94,
+            0.95,
+            0.96,
+            0.89
+          ]
+        },
+        {
+          "ticker": "KSA",
+          "name": "\ud83c\uddf8\ud83c\udde6 Saudi Arabia",
+          "values": [
+            0.89,
+            0.87,
+            0.83,
+            0.84,
+            0.93,
+            0.93
+          ]
+        },
+        {
+          "ticker": "EWW",
+          "name": "\ud83c\uddf2\ud83c\uddfd Mexico",
+          "values": [
+            1.03,
+            1.01,
+            1.08,
+            0.97,
+            0.97,
+            1.03
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "name": "\ud83d\udfe1 US 20yr Bond",
+          "values": [
+            0.85,
+            0.86,
+            0.91,
+            0.91,
+            0.82,
+            0.87
+          ]
+        },
+        {
+          "ticker": "IEF",
+          "name": "\ud83d\udfe1 US 7-10yr Bond",
+          "values": [
+            0.85,
+            0.82,
+            0.92,
+            0.92,
+            0.91,
+            0.91
+          ]
+        },
+        {
+          "ticker": "GLD",
+          "name": "\ud83e\udd47 Gold",
+          "values": [
+            1.1,
+            0.97,
+            1.06,
+            0.98,
+            0.9,
+            0.88
+          ]
+        }
+      ]
+    },
+    "l2_heatmap": {
+      "months": [
+        "Jun 26",
+        "Jul 26",
+        "Aug 26",
+        "Sep 26",
+        "Oct 26",
+        "Nov 26"
+      ],
+      "rows": [
+        {
+          "ticker": "SMH",
+          "name": "Semiconductors",
+          "values": [
+            1.64,
+            1.75,
+            1.4,
+            1.32,
+            1.44,
+            1.36
+          ]
+        },
+        {
+          "ticker": "XLF",
+          "name": "Financials",
+          "values": [
+            0.85,
+            0.89,
+            0.9,
+            0.97,
+            0.93,
+            1.0
+          ]
+        },
+        {
+          "ticker": "XLE",
+          "name": "Energy",
+          "values": [
+            1.04,
+            1.02,
+            1.1,
+            1.23,
+            1.22,
+            1.36
+          ]
+        },
+        {
+          "ticker": "XLV",
+          "name": "Health Care",
+          "values": [
+            0.95,
+            1.01,
+            0.99,
+            1.03,
+            1.06,
+            1.13
+          ]
+        },
+        {
+          "ticker": "XLI",
+          "name": "Industrials",
+          "values": [
+            0.96,
+            1.0,
+            0.99,
+            1.01,
+            0.98,
+            1.02
+          ]
+        },
+        {
+          "ticker": "XLY",
+          "name": "Cons. Discretionary",
+          "values": [
+            0.91,
+            0.92,
+            0.83,
+            0.86,
+            0.87,
+            0.97
+          ]
+        },
+        {
+          "ticker": "XLP",
+          "name": "Cons. Staples",
+          "values": [
+            0.88,
+            0.91,
+            0.89,
+            0.97,
+            1.03,
+            1.12
+          ]
+        },
+        {
+          "ticker": "XLU",
+          "name": "Utilities",
+          "values": [
+            0.92,
+            0.91,
+            0.94,
+            0.92,
+            0.86,
+            0.89
+          ]
+        },
+        {
+          "ticker": "XLRE",
+          "name": "Real Estate",
+          "values": [
+            0.91,
+            0.91,
+            0.95,
+            0.96,
+            0.99,
+            0.99
+          ]
+        },
+        {
+          "ticker": "XLB",
+          "name": "Materials",
+          "values": [
+            0.97,
+            0.99,
+            0.94,
+            1.02,
+            1.01,
+            1.08
+          ]
+        },
+        {
+          "ticker": "XLC",
+          "name": "Communication",
+          "values": [
+            0.95,
+            0.88,
+            0.8,
+            0.86,
+            0.94,
+            0.86
+          ]
+        },
+        {
+          "ticker": "TLT",
+          "name": "\ud83d\udfe1 US 20yr Bond",
+          "values": [
+            0.86,
+            0.88,
+            0.92,
+            0.92,
+            0.83,
+            0.87
+          ]
+        },
+        {
+          "ticker": "GLD",
+          "name": "\ud83e\udd47 Gold",
+          "values": [
+            1.11,
+            1.0,
+            1.07,
+            1.0,
+            0.9,
+            0.89
+          ]
+        }
+      ]
+    },
+    "clarity_score": 10.0,
+    "clarity_components": {
+      "margin": 10.0,
+      "consistency": 10.0,
+      "volume": 10.0,
+      "avg_rs": 1.5021,
+      "streak": 4,
+      "threshold": 5.5
+    }
+  },
+  "est_cost_usd": 0.0,
+  "dd_context": {
+    "current": -7.28,
+    "max": -34.24,
+    "duration_m": 3,
+    "similar_10y": 11,
+    "severity_pct": 21.3
+  },
+  "theme_watchlist": [
+    {
+      "ticker": "XLE",
+      "name": "\ud83d\udee2\ufe0f Energy",
+      "rs": 1.4246,
+      "streak_months": 8,
+      "outperforms": true,
+      "status": "IN UNIVERSE",
+      "in_universe": true
+    },
+    {
+      "ticker": "SMH",
+      "name": "\ud83d\udd2c Semiconductors",
+      "rs": 1.331,
+      "streak_months": 16,
+      "outperforms": true,
+      "status": "IN UNIVERSE",
+      "in_universe": true
+    },
+    {
+      "ticker": "CIBR",
+      "name": "\ud83d\udd12 Cybersecurity",
+      "rs": 1.2338,
+      "streak_months": 5,
+      "outperforms": true,
+      "status": "EMERGING",
+      "in_universe": false
+    },
+    {
+      "ticker": "IBB",
+      "name": "\ud83e\uddec Biotech",
+      "rs": 1.1222,
+      "streak_months": 12,
+      "outperforms": true,
+      "status": "\u2605 PROMOTION CANDIDATE",
+      "in_universe": false
+    },
+    {
+      "ticker": "SKYY",
+      "name": "\u2601\ufe0f Cloud Computing",
+      "rs": 1.1094,
+      "streak_months": 3,
+      "outperforms": true,
+      "status": "EMERGING",
+      "in_universe": false
+    },
+    {
+      "ticker": "PAVE",
+      "name": "\ud83c\udfd7\ufe0f US Infrastructure",
+      "rs": 0.9948,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    },
+    {
+      "ticker": "ARKK",
+      "name": "\ud83d\ude80 Disruptive Innovation",
+      "rs": 0.9067,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    },
+    {
+      "ticker": "LIT",
+      "name": "\ud83d\udd0b Lithium & Battery",
+      "rs": 0.8491,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    },
+    {
+      "ticker": "BOTZ",
+      "name": "\ud83e\udd16 Robotics & AI",
+      "rs": 0.8235,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    },
+    {
+      "ticker": "TAN",
+      "name": "\u2600\ufe0f Solar",
+      "rs": 0.7353,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    },
+    {
+      "ticker": "FINX",
+      "name": "\ud83d\udcb3 FinTech",
+      "rs": 0.7018,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    },
+    {
+      "ticker": "URA",
+      "name": "\u269b\ufe0f Uranium / Nuclear",
+      "rs": 0.6982,
+      "streak_months": 0,
+      "outperforms": false,
+      "status": "underperform",
+      "in_universe": false
+    }
+  ],
+  "portfolio_size": 30000,
+  "holdings_history": [
+    [
+      "EWY",
+      "SMH"
+    ],
+    [
+      "EWY",
+      "SMH"
+    ],
+    [
+      "EWY",
+      "SMH"
+    ],
+    [
+      "EWY",
+      "SMH"
+    ],
+    [
+      "EWY",
+      "EWT"
+    ],
+    [
+      "EWY",
+      "EWT"
+    ],
+    [
+      "EWT",
+      "SMH"
+    ],
+    [
+      "EWY",
+      "EWT"
+    ],
+    [
+      "EWY",
+      "EWT"
+    ],
+    [
+      "EWY",
+      "EWT"
+    ],
+    [
+      "EWY",
+      "EWT"
+    ],
+    [
+      "EWT",
+      "EWY"
+    ],
+    [
+      "EWT",
+      "EWY"
+    ]
+  ],
+  "prev_holdings": [
+    {
+      "ticker": "EWT",
+      "weight": 0.5,
+      "layer": "L1"
+    },
+    {
+      "ticker": "EWY",
+      "weight": 0.5,
+      "layer": "L1"
+    }
+  ],
+  "config": {
+    "l1_top_n": 2,
+    "l2_top_n": 3,
+    "benchmark_l1": "VT",
+    "benchmark_l2": "SPY",
+    "score_threshold": 5.5,
+    "lookback_months": 11
+  }
+}
